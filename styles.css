@@ -142,7 +142,7 @@ main:focus { outline: none; }
 .key .k-tie::before { background: var(--tie-soft); border: 1px solid var(--tie); }
 .key .k-out::before { background: var(--out-soft); border: 1px solid var(--line-strong); }
 
-.table-wrap { overflow-x: auto; }
+.table-wrap { overflow-x: auto; position: relative; }
 table.standings { border-collapse: collapse; width: 100%; font-size: 15px; }
 .standings th, .standings td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
 .standings th { font-size: 13px; color: var(--muted); font-weight: 600; position: sticky; top: 0; background: var(--panel); }
