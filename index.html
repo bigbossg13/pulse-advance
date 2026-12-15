@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PulseAdvance · FTC advancement points</title>
+  <meta name="description" content="FTC advancement points for every team and event, and what your team needs to advance.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36' fill='none'%3E%3Crect width='36' height='36' rx='8' fill='%23ff9b25'/%3E%3Cpath d='M24.5 6.74A13 13 0 1 1 11.5 6.74' stroke='%2315171C' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpath d='M20.5 3 11 19h6.5l-2 11.5L25 14.5h-6.5z' fill='%2315171C'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#" aria-label="PulseAdvance home">
+      <svg class="logo" width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="M24.5 6.74A13 13 0 1 1 11.5 6.74" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M20.5 3 11 19h6.5l-2 11.5L25 14.5h-6.5z" fill="currentColor"/></svg>
+      <span>PulseAdvance</span>
+    </a>
+    <form id="search-form" class="search" role="search">
+      <label class="sr-only" for="search">Find a team</label>
+      <input id="search" type="search" placeholder="Team number or name" autocomplete="off" inputmode="search">
+      <button type="submit">Find</button>
+    </form>
+    <label class="season">
+      <span>Season</span>
+      <select id="season"></select>
+    </label>
+  </header>
+
+  <main id="main" tabindex="-1"></main>
+
+  <footer class="foot">
+    <p>Data from <a href="https://ftcscout.org">FTCScout</a>. Advancement points follow Section 4 of the <a href="https://ftc-resources.firstinspires.org/ftc/game/manual">FTC Competition Manual</a>. Part of the <a href="https://bigbossg13.github.io/pulse-home/">Pulse suite</a>. Unofficial fan project, not affiliated with <i>FIRST</i>.</p>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
